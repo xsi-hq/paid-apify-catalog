@@ -2,6 +2,8 @@
 
 Public site: https://xsi-ai.com
 
+Node client, installable from GitHub: https://github.com/xsi-hq/paid-apify-client
+
 Hugging Face dataset: https://huggingface.co/datasets/xsi-ai/paid-apify-catalog
 
 This public catalog lists 22 existing paid Apify Actors from https://apify.com/xsi and the GitHub Action that runs each Actor.
