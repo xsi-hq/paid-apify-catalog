@@ -2,6 +2,8 @@
 
 Public site: https://xsi-ai.com
 
+Hugging Face dataset: https://huggingface.co/datasets/xsi-ai/paid-apify-catalog
+
 This public catalog lists 22 existing paid Apify Actors from https://apify.com/xsi and the GitHub Action that runs each Actor.
 
 The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.
