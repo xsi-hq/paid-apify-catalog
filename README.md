@@ -3,6 +3,7 @@
 Public site: https://xsi-ai.com
 
 Node client, installable from GitHub: https://github.com/xsi-hq/paid-apify-client
+Local MCP server: https://github.com/xsi-hq/paid-apify-mcp
 
 Hugging Face dataset: https://huggingface.co/datasets/xsi-ai/paid-apify-catalog
 
