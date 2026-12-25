@@ -67,7 +67,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/website-brand-kit-action/main/n8n/website-brand-kit-n8n.json"
     },
     {
       "slug": "saas-pricing-page-extractor",
@@ -78,7 +78,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/saas-pricing-page-extractor-action/main/n8n/saas-pricing-page-extractor-n8n.json"
     },
     {
       "slug": "official-company-registries",
@@ -89,7 +89,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/official-company-registries-action/main/n8n/official-company-registries-n8n.json"
     },
     {
       "slug": "agent-readiness-audit",
@@ -100,7 +100,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-readiness-audit-action/main/n8n/agent-readiness-audit-n8n.json"
     },
     {
       "slug": "web-bot-auth-identity-monitor",
@@ -111,7 +111,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/web-bot-auth-identity-monitor-action/main/n8n/web-bot-auth-identity-monitor-n8n.json"
     },
     {
       "slug": "mcp-remote-conformance-interop-qa",
@@ -122,7 +122,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-remote-conformance-interop-qa-action/main/n8n/mcp-remote-conformance-interop-qa-n8n.json"
     },
     {
       "slug": "erc8004-agent-registration-validator",
@@ -133,7 +133,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/erc8004-agent-registration-validator-action/main/n8n/erc8004-agent-registration-validator-n8n.json"
     },
     {
       "slug": "agents-md-validator",
@@ -144,7 +144,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agents-md-validator-action/main/n8n/agents-md-validator-n8n.json"
     },
     {
       "slug": "agent-skills-discovery",
@@ -155,7 +155,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-skills-discovery-action/main/n8n/agent-skills-discovery-n8n.json"
     },
     {
       "slug": "mcp-server-card-validator",
@@ -166,7 +166,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-server-card-validator-action/main/n8n/mcp-server-card-validator-n8n.json"
     },
     {
       "slug": "oauth-protected-resource-validator",
@@ -177,7 +177,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/oauth-protected-resource-validator-action/main/n8n/oauth-protected-resource-validator-n8n.json"
     },
     {
       "slug": "c2pa-ai-disclosure-validator",
@@ -188,7 +188,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/c2pa-ai-disclosure-validator-action/main/n8n/c2pa-ai-disclosure-validator-n8n.json"
     },
     {
       "slug": "x402-payment-requirements-verifier",
@@ -199,7 +199,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/x402-payment-requirements-verifier-action/main/n8n/x402-payment-requirements-verifier-n8n.json"
     },
     {
       "slug": "agent-tool-schema-linter",
@@ -210,7 +210,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-tool-schema-linter-action/main/n8n/agent-tool-schema-linter-n8n.json"
     },
     {
       "slug": "mcp-tool-change-monitor",
@@ -221,7 +221,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-tool-change-monitor-action/main/n8n/mcp-tool-change-monitor-n8n.json"
     },
     {
       "slug": "openapi-spec-finder-diff",
@@ -232,7 +232,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/openapi-spec-finder-diff-action/main/n8n/openapi-spec-finder-diff-n8n.json"
     },
     {
       "slug": "federal-register-ecfr-for-agents",
@@ -243,7 +243,7 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": ""
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/federal-register-ecfr-for-agents-action/main/n8n/federal-register-ecfr-for-agents-n8n.json"
     }
   ]
 }
