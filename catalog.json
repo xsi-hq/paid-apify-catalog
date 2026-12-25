@@ -12,7 +12,14 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/pdf-to-markdown-action/main/n8n/pdf-to-markdown-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/pdf-to-markdown-action/main/n8n/pdf-to-markdown-n8n.json",
+      "starting_price_usd": 0.002,
+      "pricing_events_usd": {
+        "pdf-converted": 0.002,
+        "pages-100": 0.002,
+        "ocr-page": 0.005
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-pdf-to-markdown"
     },
     {
       "slug": "sitemap-url-extractor",
@@ -23,7 +30,13 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/sitemap-url-extractor-action/main/n8n/sitemap-url-extractor-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/sitemap-url-extractor-action/main/n8n/sitemap-url-extractor-n8n.json",
+      "starting_price_usd": 0.0002,
+      "pricing_events_usd": {
+        "url": 0.0002,
+        "url-checked": 0.0005
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-sitemap-url-extractor"
     },
     {
       "slug": "ats-jobs-api",
@@ -34,7 +47,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/ats-jobs-api-action/main/n8n/ats-jobs-api-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/ats-jobs-api-action/main/n8n/ats-jobs-api-n8n.json",
+      "starting_price_usd": 0.0025,
+      "pricing_events_usd": {
+        "job": 0.0025
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-ats-jobs-api"
     },
     {
       "slug": "tech-stack-detector",
@@ -45,7 +63,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/tech-stack-detector-action/main/n8n/tech-stack-detector-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/tech-stack-detector-action/main/n8n/tech-stack-detector-n8n.json",
+      "starting_price_usd": 0.0012,
+      "pricing_events_usd": {
+        "site-analyzed": 0.0012
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-tech-stack-detector"
     },
     {
       "slug": "domain-rdap-checker",
@@ -56,7 +79,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/domain-rdap-checker-action/main/n8n/domain-rdap-checker-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/domain-rdap-checker-action/main/n8n/domain-rdap-checker-n8n.json",
+      "starting_price_usd": 0.0004,
+      "pricing_events_usd": {
+        "domain-checked": 0.0004
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-domain-rdap-checker"
     },
     {
       "slug": "website-brand-kit",
@@ -67,7 +95,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/website-brand-kit-action/main/n8n/website-brand-kit-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/website-brand-kit-action/main/n8n/website-brand-kit-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "brand-extracted": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-website-brand-kit"
     },
     {
       "slug": "saas-pricing-page-extractor",
@@ -78,7 +111,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/saas-pricing-page-extractor-action/main/n8n/saas-pricing-page-extractor-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/saas-pricing-page-extractor-action/main/n8n/saas-pricing-page-extractor-n8n.json",
+      "starting_price_usd": 0.005,
+      "pricing_events_usd": {
+        "pricing-page": 0.005
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-saas-pricing-page-extractor"
     },
     {
       "slug": "official-company-registries",
@@ -89,7 +127,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/official-company-registries-action/main/n8n/official-company-registries-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/official-company-registries-action/main/n8n/official-company-registries-n8n.json",
+      "starting_price_usd": 0.0035,
+      "pricing_events_usd": {
+        "company": 0.0035
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-official-company-registries"
     },
     {
       "slug": "agent-readiness-audit",
@@ -100,7 +143,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-readiness-audit-action/main/n8n/agent-readiness-audit-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-readiness-audit-action/main/n8n/agent-readiness-audit-n8n.json",
+      "starting_price_usd": 0.004,
+      "pricing_events_usd": {
+        "domain-audited": 0.004
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-agent-readiness-audit"
     },
     {
       "slug": "web-bot-auth-identity-monitor",
@@ -111,7 +159,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/web-bot-auth-identity-monitor-action/main/n8n/web-bot-auth-identity-monitor-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/web-bot-auth-identity-monitor-action/main/n8n/web-bot-auth-identity-monitor-n8n.json",
+      "starting_price_usd": 0.03,
+      "pricing_events_usd": {
+        "agent-domain-checked": 0.03
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-web-bot-auth-identity-monitor"
     },
     {
       "slug": "mcp-remote-conformance-interop-qa",
@@ -122,7 +175,13 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-remote-conformance-interop-qa-action/main/n8n/mcp-remote-conformance-interop-qa-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-remote-conformance-interop-qa-action/main/n8n/mcp-remote-conformance-interop-qa-n8n.json",
+      "starting_price_usd": 0.002,
+      "pricing_events_usd": {
+        "conformance-interop-report": 0.25,
+        "tool-analyzed": 0.002
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-mcp-remote-conformance-interop-qa"
     },
     {
       "slug": "erc8004-agent-registration-validator",
@@ -133,7 +192,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/erc8004-agent-registration-validator-action/main/n8n/erc8004-agent-registration-validator-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/erc8004-agent-registration-validator-action/main/n8n/erc8004-agent-registration-validator-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "erc8004-report": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-erc8004-agent-registration-validator"
     },
     {
       "slug": "agents-md-validator",
@@ -144,7 +208,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agents-md-validator-action/main/n8n/agents-md-validator-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agents-md-validator-action/main/n8n/agents-md-validator-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "agents-md-report": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-agents-md-validator"
     },
     {
       "slug": "agent-skills-discovery",
@@ -155,7 +224,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-skills-discovery-action/main/n8n/agent-skills-discovery-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-skills-discovery-action/main/n8n/agent-skills-discovery-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "agent-skills-report": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-agent-skills-discovery"
     },
     {
       "slug": "mcp-server-card-validator",
@@ -166,7 +240,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-server-card-validator-action/main/n8n/mcp-server-card-validator-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-server-card-validator-action/main/n8n/mcp-server-card-validator-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "mcp-card-report": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-mcp-server-card-validator"
     },
     {
       "slug": "oauth-protected-resource-validator",
@@ -177,7 +256,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/oauth-protected-resource-validator-action/main/n8n/oauth-protected-resource-validator-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/oauth-protected-resource-validator-action/main/n8n/oauth-protected-resource-validator-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "oauth-pr-report": 0.001
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-oauth-protected-resource-validator"
     },
     {
       "slug": "c2pa-ai-disclosure-validator",
@@ -188,7 +272,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/c2pa-ai-disclosure-validator-action/main/n8n/c2pa-ai-disclosure-validator-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/c2pa-ai-disclosure-validator-action/main/n8n/c2pa-ai-disclosure-validator-n8n.json",
+      "starting_price_usd": 0.02,
+      "pricing_events_usd": {
+        "disclosure-report": 0.02
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-c2pa-ai-disclosure-validator"
     },
     {
       "slug": "x402-payment-requirements-verifier",
@@ -199,7 +288,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/x402-payment-requirements-verifier-action/main/n8n/x402-payment-requirements-verifier-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/x402-payment-requirements-verifier-action/main/n8n/x402-payment-requirements-verifier-n8n.json",
+      "starting_price_usd": 0.02,
+      "pricing_events_usd": {
+        "x402-requirements-report": 0.02
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-x402-payment-requirements-verifier"
     },
     {
       "slug": "agent-tool-schema-linter",
@@ -210,7 +304,12 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-tool-schema-linter-action/main/n8n/agent-tool-schema-linter-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/agent-tool-schema-linter-action/main/n8n/agent-tool-schema-linter-n8n.json",
+      "starting_price_usd": 0.02,
+      "pricing_events_usd": {
+        "tool-schema-report": 0.02
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-agent-tool-schema-linter"
     },
     {
       "slug": "mcp-tool-change-monitor",
@@ -221,7 +320,14 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-tool-change-monitor-action/main/n8n/mcp-tool-change-monitor-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/mcp-tool-change-monitor-action/main/n8n/mcp-tool-change-monitor-n8n.json",
+      "starting_price_usd": 0.001,
+      "pricing_events_usd": {
+        "check": 0.001,
+        "skill-audited": 0.01,
+        "skill-changed": 0.005
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-mcp-tool-change-monitor"
     },
     {
       "slug": "openapi-spec-finder-diff",
@@ -232,7 +338,13 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/openapi-spec-finder-diff-action/main/n8n/openapi-spec-finder-diff-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/openapi-spec-finder-diff-action/main/n8n/openapi-spec-finder-diff-n8n.json",
+      "starting_price_usd": 0.003,
+      "pricing_events_usd": {
+        "spec": 0.003,
+        "comparison": 0.003
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-openapi-spec-finder-diff"
     },
     {
       "slug": "federal-register-ecfr-for-agents",
@@ -243,7 +355,14 @@
       "pricing_model": "PAY_PER_EVENT",
       "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
       "public_site": "https://xsi-ai.com",
-      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/federal-register-ecfr-for-agents-action/main/n8n/federal-register-ecfr-for-agents-n8n.json"
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/federal-register-ecfr-for-agents-action/main/n8n/federal-register-ecfr-for-agents-n8n.json",
+      "starting_price_usd": 0.0014,
+      "pricing_events_usd": {
+        "record-returned": 0.0014
+      },
+      "xsi_catalogue_url": "https://xsi-ai.com/catalogue/actor-federal-register-ecfr-for-agents"
     }
-  ]
+  ],
+  "pricing_source": "https://api.apify.com/v2/store?username=xsi",
+  "pricing_verified_at": "2026-12-25T15:15:00Z"
 }
