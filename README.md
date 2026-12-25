@@ -6,6 +6,7 @@ Node client, installable from GitHub: https://github.com/xsi-hq/paid-apify-clien
 Local MCP server: https://github.com/xsi-hq/paid-apify-mcp
 
 Hugging Face dataset: https://huggingface.co/datasets/xsi-ai/paid-apify-catalog
+Postman collection, importable Collection v2.1 for the 22 paid Actors: https://github.com/xsi-hq/paid-apify-postman
 
 This public catalog lists 22 existing paid Apify Actors from https://apify.com/xsi and the GitHub Action that runs each Actor.
 

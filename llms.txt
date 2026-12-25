@@ -107,3 +107,8 @@ The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is r
 - [MCP Tool Change & Agent Skills Security Monitor](https://raw.githubusercontent.com/xsi-hq/mcp-tool-change-monitor-action/main/activepieces/mcp-tool-change-monitor-activepieces.json)
 - [OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools](https://raw.githubusercontent.com/xsi-hq/openapi-spec-finder-diff-action/main/activepieces/openapi-spec-finder-diff-activepieces.json)
 - [Federal Register and eCFR for AI Agents](https://raw.githubusercontent.com/xsi-hq/federal-register-ecfr-for-agents-action/main/activepieces/federal-register-ecfr-for-agents-activepieces.json)
+
+## Postman collection
+
+- [XSI-Ai paid Apify Actors, Postman Collection v2.1](https://raw.githubusercontent.com/xsi-hq/paid-apify-postman/main/xsi-ai-paid-apify.postman_collection.json)
+- Repository: https://github.com/xsi-hq/paid-apify-postman
