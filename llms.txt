@@ -5,6 +5,7 @@ The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is r
 - Catalog home: https://xsi-hq.github.io/paid-apify-catalog/
 - Node and Python client: https://github.com/xsi-hq/paid-apify-client
 - Runnable client examples (curl, Node, Python): https://github.com/xsi-hq/paid-apify-examples and https://xsi-hq.github.io/paid-apify-examples/
+- Bruno collection: https://github.com/xsi-hq/paid-apify-bruno and https://xsi-hq.github.io/paid-apify-bruno/
 - Local MCP server: https://github.com/xsi-hq/paid-apify-mcp
 - Apify profile: https://apify.com/xsi
 - Public site: https://xsi-ai.com
