@@ -69,4 +69,7 @@
   <url>
     <loc>https://xsi-hq.github.io/paid-apify-catalog/federal-register-ecfr-for-agents/</loc>
   </url>
+  <url>
+    <loc>https://xsi-hq.github.io/paid-apify-catalog/llms.txt</loc>
+  </url>
 </urlset>
