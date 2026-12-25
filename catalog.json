@@ -1,0 +1,249 @@
+{
+  "public_site": "https://xsi-ai.com",
+  "apify_profile": "https://apify.com/xsi",
+  "count": 22,
+  "products": [
+    {
+      "slug": "pdf-to-markdown",
+      "title": "PDF to Markdown for AI & RAG: Tables, OCR, Chunks",
+      "apify_url": "https://apify.com/xsi/pdf-to-markdown",
+      "github_action": "https://github.com/xsi-hq/pdf-to-markdown-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/pdf-to-markdown/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/pdf-to-markdown-action/main/n8n/pdf-to-markdown-n8n.json"
+    },
+    {
+      "slug": "sitemap-url-extractor",
+      "title": "Sitemap URL Extractor: All URLs, Lastmod & Status",
+      "apify_url": "https://apify.com/xsi/sitemap-url-extractor",
+      "github_action": "https://github.com/xsi-hq/sitemap-url-extractor-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/sitemap-url-extractor/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/sitemap-url-extractor-action/main/n8n/sitemap-url-extractor-n8n.json"
+    },
+    {
+      "slug": "ats-jobs-api",
+      "title": "Career Site Jobs API: Company Job Postings Feed",
+      "apify_url": "https://apify.com/xsi/ats-jobs-api",
+      "github_action": "https://github.com/xsi-hq/ats-jobs-api-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/ats-jobs-api/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/ats-jobs-api-action/main/n8n/ats-jobs-api-n8n.json"
+    },
+    {
+      "slug": "tech-stack-detector",
+      "title": "Tech Stack Detector: BuiltWith & Wappalyzer Alternative",
+      "apify_url": "https://apify.com/xsi/tech-stack-detector",
+      "github_action": "https://github.com/xsi-hq/tech-stack-detector-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/tech-stack-detector/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/tech-stack-detector-action/main/n8n/tech-stack-detector-n8n.json"
+    },
+    {
+      "slug": "domain-rdap-checker",
+      "title": "Domain Availability Checker: RDAP Lookup & Expiry",
+      "apify_url": "https://apify.com/xsi/domain-rdap-checker",
+      "github_action": "https://github.com/xsi-hq/domain-rdap-checker-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/domain-rdap-checker/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": "https://raw.githubusercontent.com/xsi-hq/domain-rdap-checker-action/main/n8n/domain-rdap-checker-n8n.json"
+    },
+    {
+      "slug": "website-brand-kit",
+      "title": "Website Brand Kit: Logo, Colors, Fonts & Socials",
+      "apify_url": "https://apify.com/xsi/website-brand-kit",
+      "github_action": "https://github.com/xsi-hq/website-brand-kit-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/website-brand-kit/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "saas-pricing-page-extractor",
+      "title": "SaaS Pricing Page Extractor: Plans, Prices & Limits to JSON",
+      "apify_url": "https://apify.com/xsi/saas-pricing-page-extractor",
+      "github_action": "https://github.com/xsi-hq/saas-pricing-page-extractor-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/saas-pricing-page-extractor/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "official-company-registries",
+      "title": "Official Company Registries: France SIRENE + GLEIF LEI",
+      "apify_url": "https://apify.com/xsi/official-company-registries",
+      "github_action": "https://github.com/xsi-hq/official-company-registries-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/official-company-registries/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "agent-readiness-audit",
+      "title": "AI Agent & AI Search Readiness Audit: llms.txt, Schema",
+      "apify_url": "https://apify.com/xsi/agent-readiness-audit",
+      "github_action": "https://github.com/xsi-hq/agent-readiness-audit-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/agent-readiness-audit/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "web-bot-auth-identity-monitor",
+      "title": "Web Bot Auth Monitor: JWKS, Agent Card, Key Health",
+      "apify_url": "https://apify.com/xsi/web-bot-auth-identity-monitor",
+      "github_action": "https://github.com/xsi-hq/web-bot-auth-identity-monitor-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/web-bot-auth-identity-monitor/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "mcp-remote-conformance-interop-qa",
+      "title": "MCP Conformance & Interop QA: Auth, Staging vs Prod",
+      "apify_url": "https://apify.com/xsi/mcp-remote-conformance-interop-qa",
+      "github_action": "https://github.com/xsi-hq/mcp-remote-conformance-interop-qa-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/mcp-remote-conformance-interop-qa/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "erc8004-agent-registration-validator",
+      "title": "ERC-8004 Agent Registration Validator",
+      "apify_url": "https://apify.com/xsi/erc8004-agent-registration-validator",
+      "github_action": "https://github.com/xsi-hq/erc8004-agent-registration-validator-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/erc8004-agent-registration-validator/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "agents-md-validator",
+      "title": "AGENTS.md Validator: Coding-Agent Instructions QA",
+      "apify_url": "https://apify.com/xsi/agents-md-validator",
+      "github_action": "https://github.com/xsi-hq/agents-md-validator-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/agents-md-validator/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "agent-skills-discovery",
+      "title": "Agent Skills Discovery: SKILL.md Index Finder",
+      "apify_url": "https://apify.com/xsi/agent-skills-discovery",
+      "github_action": "https://github.com/xsi-hq/agent-skills-discovery-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/agent-skills-discovery/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "mcp-server-card-validator",
+      "title": "MCP Server Card Validator: .well-known/mcp.json QA",
+      "apify_url": "https://apify.com/xsi/mcp-server-card-validator",
+      "github_action": "https://github.com/xsi-hq/mcp-server-card-validator-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/mcp-server-card-validator/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "oauth-protected-resource-validator",
+      "title": "OAuth Protected Resource Validator for MCP (RFC 9728)",
+      "apify_url": "https://apify.com/xsi/oauth-protected-resource-validator",
+      "github_action": "https://github.com/xsi-hq/oauth-protected-resource-validator-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/oauth-protected-resource-validator/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "c2pa-ai-disclosure-validator",
+      "title": "C2PA & AI Disclosure Validator: Credentials, IPTC, Diff",
+      "apify_url": "https://apify.com/xsi/c2pa-ai-disclosure-validator",
+      "github_action": "https://github.com/xsi-hq/c2pa-ai-disclosure-validator-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/c2pa-ai-disclosure-validator/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "x402-payment-requirements-verifier",
+      "title": "x402 Payment Verifier: 402, Bazaar, Expected vs Observed",
+      "apify_url": "https://apify.com/xsi/x402-payment-requirements-verifier",
+      "github_action": "https://github.com/xsi-hq/x402-payment-requirements-verifier-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/x402-payment-requirements-verifier/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "agent-tool-schema-linter",
+      "title": "Agent Tool Schema Linter: Strict, MCP, Anthropic, Gemini",
+      "apify_url": "https://apify.com/xsi/agent-tool-schema-linter",
+      "github_action": "https://github.com/xsi-hq/agent-tool-schema-linter-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/agent-tool-schema-linter/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "mcp-tool-change-monitor",
+      "title": "MCP Tool Change & Agent Skills Security Monitor",
+      "apify_url": "https://apify.com/xsi/mcp-tool-change-monitor",
+      "github_action": "https://github.com/xsi-hq/mcp-tool-change-monitor-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/mcp-tool-change-monitor/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "openapi-spec-finder-diff",
+      "title": "OpenAPI Spec Finder & Breaking-Change Diff + Agent Tools",
+      "apify_url": "https://apify.com/xsi/openapi-spec-finder-diff",
+      "github_action": "https://github.com/xsi-hq/openapi-spec-finder-diff-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/openapi-spec-finder-diff/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    },
+    {
+      "slug": "federal-register-ecfr-for-agents",
+      "title": "Federal Register and eCFR for AI Agents",
+      "apify_url": "https://apify.com/xsi/federal-register-ecfr-for-agents",
+      "github_action": "https://github.com/xsi-hq/federal-register-ecfr-for-agents-action",
+      "skill": "https://raw.githubusercontent.com/xsi-hq/xsi-agent-tools/main/skills/federal-register-ecfr-for-agents/SKILL.md",
+      "pricing_model": "PAY_PER_EVENT",
+      "payment": "The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required.",
+      "public_site": "https://xsi-ai.com",
+      "n8n_workflow": ""
+    }
+  ]
+}
