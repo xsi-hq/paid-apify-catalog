@@ -10,6 +10,7 @@ Postman collection, importable Collection v2.1 for the 22 paid Actors: https://g
 Runnable client examples in curl, Node and Python for the 22 paid Actors: https://github.com/xsi-hq/paid-apify-examples (page: https://xsi-hq.github.io/paid-apify-examples/)
 Bruno collection, importable API-client collection for the 22 paid Actors: https://github.com/xsi-hq/paid-apify-bruno (page: https://xsi-hq.github.io/paid-apify-bruno/)
 Browser runner and Colab notebook, run one of the 22 paid Actors with your own Apify token: https://xsi-hq.github.io/paid-apify-runner/ (notebook: https://colab.research.google.com/github/xsi-hq/paid-apify-runner/blob/main/paid-apify-runner.ipynb)
+Command-line tool, list or run the 22 paid Actors with your own Apify token: https://github.com/xsi-hq/paid-apify-cli (page: https://xsi-hq.github.io/paid-apify-cli/)
 
 This public catalog lists 22 existing paid Apify Actors from https://apify.com/xsi and the GitHub Action that runs each Actor.
 
