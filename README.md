@@ -11,6 +11,7 @@ Runnable client examples in curl, Node and Python for the 22 paid Actors: https:
 Bruno collection, importable API-client collection for the 22 paid Actors: https://github.com/xsi-hq/paid-apify-bruno (page: https://xsi-hq.github.io/paid-apify-bruno/)
 Browser runner and Colab notebook, run one of the 22 paid Actors with your own Apify token: https://xsi-hq.github.io/paid-apify-runner/ (notebook: https://colab.research.google.com/github/xsi-hq/paid-apify-runner/blob/main/paid-apify-runner.ipynb)
 Command-line tool, list or run the 22 paid Actors with your own Apify token: https://github.com/xsi-hq/paid-apify-cli (page: https://xsi-hq.github.io/paid-apify-cli/)
+OpenAPI description, for AI agents and API clients that load OpenAPI operations as tools, run the 22 paid Actors with your own Apify token: https://xsi-hq.github.io/paid-apify-openapi/openapi.json (page: https://xsi-hq.github.io/paid-apify-openapi/)
 
 This public catalog lists 22 existing paid Apify Actors from https://apify.com/xsi and the GitHub Action that runs each Actor.
 
